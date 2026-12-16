@@ -1,7 +1,7 @@
 {{- /* A customer story (/customers/<slug>), rebuilt 2026-11-08 (lane `story`) in the landing style: the hero with the
        result over a photograph and the real ChatGPT answer, the results, what the employee did in order with the real
        screens shown large, the owner's words, Ask the AIs, one action. Every word is in the page's content file or
-       data/w.json. Structured data (w/jsonld.html) reads reviewed, hero_shots, site_link and label from the same file. */ -}}
+       data/w.json. A step may carry `links` ({text, url}): the customer's own pages that the step is about, shown under it. Structured data (w/jsonld.html) reads reviewed, hero_shots, site_link and label from the same file. */ -}}
 {{- $p := . -}}
 {{- range slice "title" "description" "h1a" "h1b" "sub" "site_link" "hero_shots" "hero_img" "hero_alt" "field" "button" "prices" "figures" "did_h" "did" "words_h" "words" "ask_h" "ask_prompt" "closing_h" "closing_sub" "sources" "reviewed" }}{{ if not (isset $p.Params .) }}{{ errorf "GATE %s: front matter is missing %q" $p.File.Path . }}{{ end }}{{ end -}}
 {{- $P := .Params -}}
@@ -21,7 +21,7 @@
 <section class="cs-did"><div class="wrap">
 <h2>{{ $P.did_h }}</h2>{{ with $P.did_sub }}<p class="lede cs-sub">{{ . }}</p>{{ end }}
 <ol class="cs-steps">{{ range $i, $d := $P.did }}
-<li class="cs-step"><div class="cs-step-t"><span class="lp-steps-n">{{ add $i 1 }}</span>{{ with $d.when }}<p class="cs-when">{{ . }}</p>{{ end }}<h3>{{ $d.h }}</h3><p>{{ $d.p }}</p></div>
+<li class="cs-step"><div class="cs-step-t"><span class="lp-steps-n">{{ add $i 1 }}</span>{{ with $d.when }}<p class="cs-when">{{ . }}</p>{{ end }}<h3>{{ $d.h }}</h3><p>{{ $d.p }}</p>{{ with $d.links }}<p class="cs-out">{{ range $j, $l := . }}<a class="wlink" href="{{ $l.url }}">{{ $l.text }}</a>{{ end }}</p>{{ end }}</div>
 <div class="cs-shots cs-n{{ len $d.shots }}">{{ range $d.shots }}<figure class="cs-shot"><div class="cs-frame"><picture><source type="image/avif" srcset="{{ .src }}.avif"><img src="{{ .src }}.webp" alt="{{ .alt }}" width="{{ .w }}" height="{{ .h }}" loading="lazy" decoding="async"></picture></div>{{ with .cap }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}</div></li>
 {{ end }}</ol>
 </div></section>
