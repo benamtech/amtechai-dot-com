@@ -182,6 +182,9 @@ Book a call with Ben Palaskas: {{ $o }}/schedule-demo?business=<your business's 
 ### {{ add $i 1 }}. {{ $d.h }}
 
 {{ $d.p }}
+{{ range $d.links }}
+- [{{ .text }}]({{ .url }})
+{{- end }}
 {{ end }}
 ## {{ $P.timeline_h }}
 {{ range $P.timeline }}

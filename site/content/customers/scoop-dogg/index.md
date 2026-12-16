@@ -30,6 +30,10 @@ did:
   - when: "September 2026. Live on 3 October 2026."
     h: "First, a new website with online booking"
     p: "His employee set up the new scoopdogg.net: a price from the visitor's ZIP code, booking in a few taps, a page for every service and for each of his 16 towns. Josue changes his own prices, services and towns from his admin, and the change is live at once. ChatGPT can book him too."
+    links:
+      - {text: "His weekly pooper scooper service page", url: "https://scoopdogg.net/services/weekly-pooper-scooper-service"}
+      - {text: "His artificial turf cleaning page", url: "https://scoopdogg.net/services/weekly-turf-maintenance"}
+      - {text: "His prices", url: "https://scoopdogg.net/pricing"}
     shots:
       - {src: "/customers/scoop-dogg/site-home-desktop", alt: "scoopdogg.net's home page on a computer", w: 1200, h: 750, cap: "The home page: a price from your ZIP code before anything else is asked."}
       - {src: "/customers/scoop-dogg/site-book-desktop", alt: "The first screen of Scoop Dogg's online booking on a computer", w: 1200, h: 483, cap: "Online booking: where's your yard, then your price, then a date."}
@@ -41,6 +45,9 @@ did:
   - when: "October 2026"
     h: "Then, being found"
     p: "His employee wrote his business into the pages and listings that Google and the AI assistants read, and kept his site and his Google listing in step. By October 2026 he was first on Google Maps in Ventura and Oxnard, at the top of Google search, and first in ChatGPT for pet waste and yard cleanup across Ventura and Santa Barbara."
+    links:
+      - {text: "The towns he serves, a page for each", url: "https://scoopdogg.net/areas"}
+      - {text: "His yard care for dog owners page", url: "https://scoopdogg.net/yard-care"}
     shots:
       - {src: "/customers/scoop-dogg/chatgpt-ventura", alt: "ChatGPT's answer to who is the best dog poop removal service in Ventura: its top pick is Scoop Dogg, 5.0 from 42 reviews", w: 632, h: 336, cap: "ChatGPT, asked by Ben Palaskas on 27 October 2026. AI answers change; ask it yourself."}
       - {src: "/customers/scoop-dogg/maps-pet-waste-removal-ventura", alt: "Google Maps for pet waste removal in Ventura: Scoop Dogg first, 5.0 from 45 reviews", w: 820, h: 840, cap: "\"Pet waste removal\", searched from Ventura: Scoop Dogg first."}
