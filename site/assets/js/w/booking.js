@@ -107,8 +107,12 @@
     const at = instant(d, mins);
     return dayKey(at, zone) === forDB(d) ? localClock(at) : `${localClock(at)} ${localWeekday(at)}`;
   };
-  // Today, in Eastern Time: the platform takes bookings from tomorrow, Eastern, whatever the visitor's own date is.
+  // Today, in Eastern Time, whatever the visitor's own date is.
   const today = (() => { const [y, m, d] = dayKey(new Date(), ET).split('-').map(Number); return new Date(y, m - 1, d); })();
+  // Never today or tomorrow (2026-12-30: a call booked the day before was missed). setup_call.NOTICE_DAYS on the
+  // platform is the same number.
+  const NOTICE_DAYS = 2;
+  const firstDay = new Date(today.getFullYear(), today.getMonth(), today.getDate() + NOTICE_DAYS);
   const COMMON = [ET, 'America/Chicago', 'America/Denver', 'America/Phoenix', 'America/Los_Angeles', 'America/Anchorage', 'Pacific/Honolulu'];
   function zonePicker() {
     const sel = $('[data-zone]');
@@ -232,12 +236,12 @@
   const step3 = $('[data-step="3"]');
   $('[data-back]', step3).addEventListener('click', () => go(skip ? 0 : 2));
   const confirm = $('[data-confirm]');
-  let view = new Date(today.getFullYear(), today.getMonth(), 1);
+  let view = new Date(firstDay.getFullYear(), firstDay.getMonth(), 1);
   const monthStart = (d) => new Date(d.getFullYear(), d.getMonth(), 1);
   function calendar() {
     const y = view.getFullYear(), m = view.getMonth();
     $('[data-month]').textContent = view.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-    $('[data-prev]').disabled = !(new Date(y, m, 1) > monthStart(today));
+    $('[data-prev]').disabled = !(new Date(y, m, 1) > monthStart(firstDay));
     $('[data-nextmonth]').disabled = !(new Date(y, m + 1, 1) <= new Date(today.getFullYear(), today.getMonth() + 3, 1));
     const grid = $('[data-days]');
     $$('[data-cell]', grid).forEach((c) => c.remove());
@@ -245,7 +249,7 @@
     for (let i = 0; i < first; i++) grid.insertAdjacentHTML('beforeend', '<div data-cell class="bk-day bk-pad"></div>');
     for (let d = 1; d <= count; d++) {
       const date = new Date(y, m, d);
-      const disabled = date < today || !HOURS[date.getDay()];
+      const disabled = date < firstDay || !HOURS[date.getDay()];
       const selected = state.date ? sameDay(date, state.date) : false;
       const isToday = sameDay(date, today);
       const b = document.createElement('button');
@@ -258,7 +262,7 @@
       grid.appendChild(b);
     }
   }
-  $('[data-prev]').addEventListener('click', () => { const p = new Date(view.getFullYear(), view.getMonth() - 1, 1); if (p.getFullYear() > today.getFullYear() - 1) { view = p; calendar(); } });
+  $('[data-prev]').addEventListener('click', () => { const p = new Date(view.getFullYear(), view.getMonth() - 1, 1); if (p >= monthStart(firstDay)) { view = p; calendar(); } });
   $('[data-nextmonth]').addEventListener('click', () => { const n = new Date(view.getFullYear(), view.getMonth() + 1, 1); if (n <= new Date(today.getFullYear(), today.getMonth() + 3, 1)) { view = n; calendar(); } });
 
   async function pickDate(date) {
@@ -277,7 +281,6 @@
     if (!state.date) { msg(T.pick_date); return; }
     box.insertAdjacentHTML('beforeend', '<p class="bk-date"></p>');
     box.lastElementChild.textContent = display(state.date);
-    if (sameDay(state.date, today)) { msg(T.full); return; }
     if (state.loading) { msg(T.loading); return; }
     const slots = slotsFor(state.date);
     const taken = new Set(state.booked.map(storedMinutes).filter((m) => m !== null));
