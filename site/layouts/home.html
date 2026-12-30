@@ -14,7 +14,7 @@
 <div class="wrap hm-hero-in">
 <h1><span>{{ $P.h1a }}</span> <em>{{ $P.h1b }}</em></h1>
 <p class="hm-sub">{{ $P.sub }}</p>
-<form class="hm-start" id="start" action="{{ $app }}/start" method="get" data-start data-hm-start><label class="sr" for="start-in">{{ $P.field }}</label><input id="start-in" name="business" placeholder="{{ $P.field }}" autocomplete="off" maxlength="120" required><button class="btn" type="submit">{{ $P.button }}<span aria-hidden="true" class="arr">&rarr;</span></button></form>
+<form class="hm-start" id="start" action="/schedule-demo" method="get" data-start data-hm-start><label class="sr" for="start-in">{{ $P.field }}</label><input id="start-in" name="business" placeholder="{{ $P.field }}" autocomplete="off" maxlength="120" required><button class="btn" type="submit">{{ $P.button }}<span aria-hidden="true" class="arr">&rarr;</span></button></form>
 <ul class="hm-chips">{{ range $P.chips }}<li><button type="button" data-fill="{{ . }}">{{ . }}</button></li>{{ end }}</ul>
 <p class="hm-under">{{ $P.under }} <a href="/schedule-demo">{{ $P.book }}</a></p>
 </div>
@@ -80,7 +80,7 @@
 {{ partial "w/hmimg.html" (dict "src" $P.close_img "alt" $P.close_alt "cls" "hm-bg") }}
 <div class="wrap hm-close-in">
 <h2>{{ $P.closing_h }} <em>{{ $P.closing_sub }}</em></h2>
-<form class="hm-start" id="start-2" action="{{ $app }}/start" method="get" data-start data-hm-start><label class="sr" for="start-2-in">{{ $P.field }}</label><input id="start-2-in" name="business" placeholder="{{ $P.field }}" autocomplete="off" maxlength="120" required><button class="btn" type="submit">{{ $P.button }}<span aria-hidden="true" class="arr">&rarr;</span></button></form>
+<form class="hm-start" id="start-2" action="/schedule-demo" method="get" data-start data-hm-start><label class="sr" for="start-2-in">{{ $P.field }}</label><input id="start-2-in" name="business" placeholder="{{ $P.field }}" autocomplete="off" maxlength="120" required><button class="btn" type="submit">{{ $P.button }}<span aria-hidden="true" class="arr">&rarr;</span></button></form>
 <p class="hm-under">{{ $P.under }} <a href="/schedule-demo">{{ $P.book }}</a></p>
 </div>
 </section>
