@@ -43,7 +43,6 @@ words:
   zone_label: "Time zone"
   weekdays: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
   pick_date: "Pick a day first"
-  full: "That day is fully booked. Pick another."
   loading: "Loading the open times..."
   parts: ["Morning", "Afternoon", "Evening"]
   name_req: "Your name, please"
