@@ -1,17 +1,10 @@
-// Home (layouts/home.html): the start box's examples, and the team forming for each kind of business.
+// Home (layouts/home.html): the start boxes, and the team forming for each kind of business.
 // No library. Without this file the page shows every panel's finished state under its tab's first panel.
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// 1. The start boxes: an example fills the first box with exactly the words it shows; the placeholder walks through
-// the examples until the visitor types.
+// 1. The two start boxes hold the same business name.
 const boxes = [...document.querySelectorAll("[data-hm-start] input")];
-const chips = [...document.querySelectorAll(".hm-chips [data-fill]")];
-chips.forEach((c) => c.addEventListener("click", () => { const i = boxes[0]; i.value = c.dataset.fill; i.dispatchEvent(new Event("input", { bubbles: true })); i.focus(); }));
 boxes.forEach((a) => a.addEventListener("input", () => boxes.forEach((b) => { if (b !== a) b.value = a.value; })));
-if (boxes[0] && chips.length && !REDUCE) {
-  const first = boxes[0].placeholder, lines = [first, ...chips.map((c) => c.dataset.fill)]; let n = 0;
-  setInterval(() => { if (document.activeElement === boxes[0] || boxes[0].value) return; n = (n + 1) % lines.length; boxes.forEach((b) => (b.placeholder = lines[n])); }, 2600);
-}
 
 // 2. The kinds: tabs (arrow keys move, as a tablist should), each panel plays once when shown, and the tabs advance by
 // themselves until the visitor chooses one.

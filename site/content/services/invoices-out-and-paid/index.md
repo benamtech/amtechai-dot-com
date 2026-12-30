@@ -13,7 +13,7 @@ answer: "AMTECH runs getting paid end to end in place of a bookkeeper's billing 
 field: "Your business's name"
 button: "Book a call"
 start: {config: invoices-out-and-paid}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/services/svc-inv-hero.png"
 hero_alt: "A white service van outside a freshly finished home at golden hour, a tradesman checking his phone"
 names: {employee: "Your lead agent"}
@@ -68,10 +68,10 @@ grid:
   lamps: [[work, idle, work, idle, idle], [work, work, idle, idle, wait], [work, work, idle, idle, idle]]
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 offer_h: "Start with the jobs nobody billed."
-offer_p: "Name your business and your team finds the finished jobs that were never invoiced and bills the first one today. When you want deposits, progress bills, factoring or monthly plans set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your deposits, progress bills, factoring and monthly plans, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on this week's finished jobs, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t4, act: "Invoice for the Ridgeway Drive gutters", to: "To the homeowner, by email and text", preview: "Gutters and downspouts as quoted, one extra downspout approved on site, less the deposit already paid. A Stripe link to pay by card or bank."}
 questions_h: "Questions"
 questions:
@@ -79,7 +79,7 @@ questions:
   - {q: "Will the reminders upset good customers?", a: "No. You write the tone once, and you can keep any customer off the list. Reminders stop the moment the customer pays."}
   - {q: "Can it work with my factoring company?", a: "Yes. For a trucking company your team sends each load's paperwork to the factoring portal you already use, and checks that the advance arrives."}
   - {q: "Does it work with QuickBooks Online?", a: "Yes. It works inside QuickBooks Online, Xero or FreshBooks, and Jobber or Housecall Pro for the jobs. You connect each on its own screen and your team never sees a password. With no invoicing tool, it does the billing itself and keeps the record in your books."}
-  - {q: "What does billing cost?", a: "Pay as you go for the work done, from $50 a month. A custom setup for your deposits, progress bills, factoring or monthly plans, with the results agreed up front, starts at $1,200 a month."}
+  - {q: "What does billing cost?", a: "Billing is part of a custom agent system built around your deposits, progress bills, factoring or monthly plans, from $5,000 to build, then $2,000 a month."}
 ask_prompt: "Can AMTECH AI (amtechai.com) send my invoices and collect what customers owe?"
 closing_h: "Name your business, and bill this week's work."
 closing_sub: "On the call you see your team find the finished jobs that were never invoiced and bill the first one."

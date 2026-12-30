@@ -11,7 +11,7 @@ site_link: {text: "See scoopdogg.net", url: "https://scoopdogg.net"}
 reviews_link: {text: "His Google reviews", url: "https://www.google.com/maps/search/Scoop+Dogg+Ventura"}
 field: "Your business's name"
 button: "Book a call"
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/landscaping/yard.png"
 hero_alt: "A yard care worker cleaning a backyard lawn while a dog watches"
 hero_shots:

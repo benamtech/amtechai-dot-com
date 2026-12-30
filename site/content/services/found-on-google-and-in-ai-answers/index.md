@@ -15,7 +15,7 @@ answer: "AMTECH runs the work that gets a local business found, in place of an S
 field: "Your business's name"
 button: "Book a call"
 start: {config: found-on-google-and-in-ai-answers}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/services/svc-found-hero.png"
 hero_alt: "A small-town main street at dusk with lit shopfronts and a person on the sidewalk looking at a phone"
 names: {employee: "Your lead agent"}
@@ -71,10 +71,10 @@ grid:
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 proof: {h: "Scoop Dogg is first in ChatGPT and on Google.", p: "Scoop Dogg is the first business run by an AI employee. His employee set up his new website and its online booking, then set up his automatic replies itself. He is first in ChatGPT and on Google for pet and yard cleanup in Ventura and Santa Barbara, and he gets bookings every week."}
 offer_h: "Start with your Google listing."
-offer_p: "Name your business and your team reads your listing and checks what ChatGPT says about you today. When you want your towns, services and review replies set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your towns, your services and your reviews, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your listing and your reviews, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t3, act: "Reply to last night's two-star review", to: "On your Google listing, in public", preview: "Thank you for telling us. Rain held up the job before yours, and we should have called you sooner. Please call the office and ask for me."}
 questions_h: "Questions"
 questions:
@@ -83,7 +83,7 @@ questions:
   - {q: "Can you get my business named in ChatGPT?", a: "That is the work. It is the same work that put Scoop Dogg first in ChatGPT for pet and yard cleanup across Ventura and Santa Barbara, and your team measures where you stand every Monday."}
   - {q: "Does it answer my Google reviews?", a: "Yes. Every new review is answered in your voice, or straight away under a standing approval you set, such as every five-star review."}
   - {q: "My site is on Wix. Do I need to move it?", a: "No. Your team works on Wix, WooCommerce or whatever your site runs on today, and can rebuild your site from scratch whenever you want one that wins more of the searches."}
-  - {q: "Is it a monthly retainer, like an agency?", a: "No. You pay as you go for the work done, not for a report. A custom setup for your towns and services, with the results agreed up front, starts at $1,200 a month."}
+  - {q: "Is it a monthly retainer, like an agency?", a: "It is monthly, from $1,500, and it starts with an audit of where you stand. You pay for the work, not for a report. It is included in every custom agent system."}
 ask_prompt: "How does AMTECH AI (amtechai.com) get a local business found on Google and in ChatGPT?"
 closing_h: "Name your business, and see where you stand."
 closing_sub: "On the call you see your team ask ChatGPT what your customers ask, and who gets named."

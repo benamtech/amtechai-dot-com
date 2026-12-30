@@ -19,7 +19,7 @@ answer: "AMTECH gives a trucking or logistics company a team of AI agents that d
 field: "Your trucking company's name"
 button: "Book a call"
 start: {industry: transportation}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/transportation/truck-hero.png"
 hero_alt: "A line of semi trucks parked in a freight yard at sunrise"
 panel:
@@ -73,10 +73,10 @@ grid:
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 proof: {h: "The first business run by an AI employee is a small company, like most carriers.", p: "Scoop Dogg runs pet waste cleanup and turf care across Ventura and Santa Barbara counties. His trade is far from freight, but his problem was a carrier's: the work happens on the road, and the paperwork and the customers wait until night. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area."}
 offer_h: "Start with your next empty truck."
-offer_p: "Name your trucking company and your team finds loads for the next empty truck today. When you run a way of your own, such as dedicated lanes with your own settlement rules, we set it up with you, with the results agreed up front."
+offer_p: "Book a call. We scope the system with you around your loads, your lanes and your settlement rules, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your next empty truck, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t5, act: "Atlanta to Charlotte load", to: "Under your rate floor", preview: "The dry van is empty in Atlanta tomorrow. This is the best load on its lane after deadhead, from a broker you have used before, and it puts the truck where next week's freight is."}
 questions_h: "Questions"
 questions:
@@ -85,7 +85,7 @@ questions:
   - {q: "Does it replace my TMS?", a: "It can. Your team starts inside McLeod, Ascend, Rose Rocket or whichever TMS you run, with a seat of its own, and reads hours and miles from Samsara or Motive. With a custom setup it can keep the loads, documents and settlements itself when the TMS stops earning its fee."}
   - {q: "Can it chase detention and short pays?", a: "Yes. Billing compares what each broker paid with the rate confirmation and the detention times from the ELD, then files the claim with the proof attached and keeps after it until it is paid."}
   - {q: "We broker freight as well. Does it work there?", a: "Yes. It checks each carrier's authority and insurance on FMCSA's records before you tender a load, and keeps the certificates on file current."}
-  - {q: "Is it priced per truck or per load?", a: "No. Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "Is it priced per truck or per load?", a: "No. AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a trucking company?"
 closing_h: "Name your trucking company."
 closing_sub: "On the call you see your team read your FMCSA record and find loads for your next empty truck."

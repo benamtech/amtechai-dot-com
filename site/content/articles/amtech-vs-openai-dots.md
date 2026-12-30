@@ -21,7 +21,7 @@ faqs:
   - q: "Can I use ChatGPT and AMTECH together?"
     a: "Yes. Many owners keep ChatGPT for their own questions while the business runs its own agent team."
   - q: "What does AMTECH cost?"
-    a: "Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."
+    a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."
 citations:
   - { label: "Introducing Dots", url: "https://openai.com/index/introducing-dots/", publisher: "OpenAI" }
   - { label: "Getting started with your dot", url: "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot", publisher: "OpenAI Help Center" }

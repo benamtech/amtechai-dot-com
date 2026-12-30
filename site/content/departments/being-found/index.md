@@ -14,7 +14,7 @@ answer: "Being found is the AMTECH department that does the whole job of a local
 field: "Your business's name"
 button: "Book a call"
 start: {config: being-found}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/services/svc-dept-hero.png"
 hero_alt: "A bright office with two monitors showing blurred map and web page layouts beside a large window"
 names: {employee: "Your lead agent"}
@@ -77,10 +77,10 @@ cards:
   - {who: [t2], h: "Inquiries answered and booked", p: "Every lead the visibility brings in, answered and followed up.", href: "/services#inquiries-answered-and-booked"}
 proof: {h: "Scoop Dogg: first in ChatGPT and on Google for pet and yard cleanup.", p: "Scoop Dogg is the first business run by an AI employee. His employee set up his new website and its online booking, then set up his automatic replies itself, so every booking and quote request is answered at his real prices. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in Ventura and Santa Barbara."}
 offer_h: "Start with what the answers say today."
-offer_p: "Name your business and your team looks up what Google and ChatGPT say about you, and shows you the first fix. When you want the whole department set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your towns, your services and the questions your customers ask, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "The department on your business, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t3, act: "Page: Pet waste removal in Oxnard", to: "To scoopdogg.net", preview: "Answers the five questions Oxnard customers ask most, with your prices, your service days and your booking link."}
 questions_h: "Questions"
 questions:
@@ -91,7 +91,7 @@ questions:
   - {q: "Is this the same as SEO?", a: "Yes, and it reaches further, because the same pages and listings that rank you on Google and Google Maps are what ChatGPT, Gemini and Google's AI Overview read when someone asks for your trade in your town."}
   - {q: "Can it build me a new website?", a: "Yes. Builder makes and launches a new site with online booking, or works on the one you have, whoever built it."}
   - {q: "How soon does it work?", a: "Your team starts on the first day. Google and the AI answers move on their own schedule, and the Monday report shows you each move."}
-  - {q: "Is being found its own plan?", a: "No. It is one of the departments your team runs, priced the same way as everything else: pay as you go from $50 a month, or custom agents with guaranteed results from $1,200 a month."}
+  - {q: "Is being found its own plan?", a: "Yes. AI search starts at $1,500 a month and begins with an audit. It is also included in every custom agent system."}
 ask_prompt: "Who is the best dog poop removal service in Ventura, CA?"
 closing_h: "Name your business."
 closing_sub: "Your team looks up what Google and ChatGPT say about you today, and shows you the first fix."

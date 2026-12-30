@@ -6,7 +6,7 @@
   const T = C.words;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const state = { step: 0, name: '', email: '', organization: '', industry: '', topic: '', date: null, time: '', booked: [], loading: false, submitting: false };
+  const state = { step: 0, name: '', email: '', phone: '', organization: '', industry: '', topic: '', date: null, time: '', booked: [], loading: false, submitting: false };
 
   // ---- dates and slots ----
   // Ben's real availability, in Eastern Time (he works on the East coast; the page quoted Pacific and offered a flat
@@ -207,10 +207,13 @@
     if (!v('name').trim()) errs.name = T.name_req;
     if (!v('email').trim()) errs.email = T.email_req;
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))) errs.email = T.email_bad;
+    const digits = v('phone').replace(/\D/g, '');
+    if (!v('phone').trim()) errs.phone = T.phone_req;
+    else if (digits.length < 10 || digits.length > 15) errs.phone = T.phone_bad;
     if (!v('organization').trim()) errs.organization = T.org_req;
-    for (const k of ['name', 'email', 'organization']) { const p = $(`[data-error="${k}"]`); p.textContent = errs[k] || ''; p.hidden = !errs[k]; info.elements[k].setAttribute('aria-invalid', errs[k] ? 'true' : 'false'); if (errs[k]) info.elements[k].setAttribute('aria-describedby', p.id = `bk-${k}-err`); }
+    for (const k of ['name', 'email', 'phone', 'organization']) { const p = $(`[data-error="${k}"]`); p.textContent = errs[k] || ''; p.hidden = !errs[k]; info.elements[k].setAttribute('aria-invalid', errs[k] ? 'true' : 'false'); if (errs[k]) info.elements[k].setAttribute('aria-describedby', p.id = `bk-${k}-err`); }
     if (Object.keys(errs).length) { info.elements[Object.keys(errs)[0]].focus(); return; }
-    state.name = v('name').trim(); state.email = v('email').trim(); state.organization = v('organization').trim();
+    state.name = v('name').trim(); state.email = v('email').trim(); state.phone = v('phone').trim(); state.organization = v('organization').trim();
     go(skip ? 3 : 1);
   });
 
@@ -326,7 +329,7 @@
   confirm.addEventListener('click', async () => {
     if (!state.date || !state.time) return;
     state.submitting = true; confirm.textContent = T.sending; times();
-    const booking = { name: state.name, email: state.email, organization: state.organization, industry: state.industry, topic: state.topic, bookingDate: forDB(state.date), bookingTime: state.time };
+    const booking = { name: state.name, email: state.email, phone: state.phone, organization: state.organization, industry: state.industry, topic: state.topic, bookingDate: forDB(state.date), bookingTime: state.time };
     const res = await createBooking(booking);
     state.submitting = false;
     if (res !== 'ok') {

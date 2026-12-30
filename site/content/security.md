@@ -17,7 +17,7 @@ answer: "An AMTECH AI team signs in to your systems with accounts of its own and
 field: "Your business's name"
 button: "Book a call"
 start: {industry: ""}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/company/co-security-hero.png"
 hero_alt: "A brass key on a wooden desk beside a closed laptop, an office door ajar behind"
 panel:
@@ -62,14 +62,14 @@ bands:
 cards_h: "Where to go next"
 cards:
   - {h: "Can an AI employee connect to my software?", p: "How it signs in to what you run.", href: "/questions/can-an-ai-employee-connect-to-my-software"}
-  - {h: "Pricing", p: "Pay as you go from $50 a month, or custom agents from $1,200/mo.", href: "/pricing"}
+  - {h: "Pricing", p: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included.", href: "/pricing"}
   - {h: "About AMTECH", p: "The company, its founder, and how to reach us.", href: "/about"}
   - {h: "Privacy", p: "AMTECH's privacy policy, in full.", href: "/privacy"}
 offer_h: "Name your business. You stay in charge."
 offer_p: "Your AI team works with sign-ins of its own and a receipt for everything it does. Book a call to see it on your business."
 options:
-  - {h: "Pay as you go", p: "Your team on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 questions_h: "Questions about security"
 questions:
   - {q: "Does my AI team know my passwords?", a: "No. It signs in with accounts of its own. Where a system needs your consent, you sign in on that system's own screen, and a mailbox password goes in through a secure card, never through the conversation."}

@@ -4,7 +4,7 @@
 # the documents, the Orbit and the 3D team, and the owner app's panel and office grid. The order is the argument: the
 # work in progress, the app finishing a job, what the four engines find, the firm at the centre of its systems, every
 # office, four promises, then one action. The lead is deal origination; answering every lead is the floor, never the
-# pitch (Ben). $1,200 a month is the minimum retainer and the engagement is sized on the call. Every figure inside a
+# pitch (Ben). $5,000 to build and $2,000 a month is the minimum and the engagement is sized on the call. Every figure inside a
 # card or document illustrates the application. Photographs: gpt-image-2.5 through AMTECH's gateway.
 title: "AI operating teams for real estate firms"
 description: "The sellers, expiring leases and off-market property in your market, read every morning and worked into a letter, valuation or offer before anyone else calls."
@@ -12,7 +12,7 @@ route: "/real-estate"
 layout: "landing"
 crumb: "Real estate"
 okf_type: "Business Type"
-llms: {order: 30, label: "Real estate", text: "AI operating teams for real estate firms: likely sellers, expiring leases, off-market deals and agent recruiting found every morning, plus listings, surveys and the firm's own software. Engagements from $1,200/mo."}
+llms: {order: 30, label: "Real estate", text: "AI operating teams for real estate firms: likely sellers, expiring leases, off-market deals and agent recruiting found every morning, plus listings, surveys and the firm's own software. Custom systems from $5,000, then $2,000/mo."}
 names: {employee: "Your operating team", t5: "Seller Finder", t1: "Lease Watch", t4: "Deal Sourcing", t2: "Recruiting", t3: "Listings", t6: "Builder"}
 team: [employee, t5, t1, t4, t2, t3, t6]
 h1a: "Find your next deals"
@@ -21,7 +21,7 @@ sub: "An AI team for your firm that finds the sellers, leases and off-market dea
 field: "Firm and city"
 button: "Get my Deal Map"
 book: {industry: "Real estate", topic: "A Market Deal Map"}
-prices: "Engagements from $1,200 a month. Your Map in seven days; one firm per market."
+prices: "Systems from $5,000, then $2,000 a month. Your Map in seven days; one firm per market."
 hero_img: "img/real-estate/hero-city.png"
 hero_alt: "A glass office tower at blue hour, seen across a still city street"
 panel:
@@ -93,7 +93,7 @@ approval: {who: t5, act: "Listing presentation for R. Castillo", to: "Sent this 
 questions_h: "Questions"
 questions:
   - {q: "Does ChatGPT recommend our agents?", a: "In our November check of 30 Tacoma agents, ChatGPT never named 24. [See if it names yours, free](/chatgpt/real-estate-agents), and how agents get named."}
-  - {q: "What does it cost?", a: "Engagements start at $1,200 a month. What you pay depends on how many offices and markets you hand over; you will have the number with your Map."}
+  - {q: "What does it cost?", a: "A system starts at $5,000 to build, then $2,000 a month. What you pay depends on how many offices and markets you hand over; you will have the number with your Map."}
   - {q: "How is this different from the AI tools we pay for?", a: "Those answer what arrives; your team finds the deals first, with the reason."}
   - {q: "Will it work with our systems?", a: "Yes. Inside your CRM, email, phone and calendar, and builds what is missing."}
   - {q: "How fast is it live?", a: "Your team is live on your deals within 14 days of your Map."}

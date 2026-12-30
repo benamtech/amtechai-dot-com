@@ -9,7 +9,7 @@ route: "/ecommerce"
 layout: "landing"
 crumb: "E-commerce"
 okf_type: "Business Type"
-llms: {order: 31, label: "E-commerce", text: "Custom AI agent teams for e-commerce brands and agencies that run many online stores: product listings, ads and creative, email campaigns and every store's numbers, on one screen. Engagements from $1,200/mo."}
+llms: {order: 31, label: "E-commerce", text: "Custom AI agent teams for e-commerce brands and agencies that run many online stores: product listings, ads and creative, email campaigns and every store's numbers, on one screen. Custom systems from $5,000, then $2,000/mo."}
 names: {employee: "Your lead agent", t1: "Catalog", t3: "Ads and creative", t2: "Email", t4: "Reporting", t5: "Research", t6: "Store builder"}
 team: [employee, t1, t3, t2, t4, t5, t6]
 h1a: "Run every store"
@@ -19,7 +19,7 @@ answer: "AMTECH builds custom teams of AI agents for e-commerce brands and for a
 field: "Your company's name"
 button: "Book a call"
 book: {industry: "E-commerce", topic: "An e-commerce agent team"}
-prices: "Custom agents with guaranteed results from $1,200 a month. Or pay as you go from $50 a month."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/ecommerce/hero.png"
 hero_alt: "A bright e-commerce studio and stockroom with a product photo table"
 panel:
@@ -76,14 +76,14 @@ offer_p: "Tell us about your stores. On the call we show the team we would build
 options:
   - {h: "One brand", p: "A team for your own stores."}
   - {h: "E-commerce agency", p: "A team for every client's store, on one screen."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t3, act: "Launch ads for the stoneware mug", to: "Copper Kettle, inside this week's budget", preview: "Three images from the new product photos, each with its own headline."}
 questions_h: "Questions"
 questions:
   - {q: "Does it work with Shopify?", a: "Yes. Your agents work inside Shopify and the tools around it: your ad accounts, your email platform, your supplier sheets and your books."}
   - {q: "Can it run stores for my clients?", a: "Yes. Each client's store gets its own team, its work and sign-ins are kept to that store, and one screen shows all of them."}
   - {q: "Does it make the ad creative too?", a: "Yes. Ads and creative are made from your own product photos and brand, and each one is checked against what sold."}
-  - {q: "What does it cost?", a: "Custom agents set up with you, with guaranteed results, start at $1,200 a month. You can also pay as you go for the work done, from $50 a month."}
+  - {q: "What does it cost?", a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for an e-commerce brand or agency?"
 closing_h: "Your stores could be running themselves."
 closing_sub: "Tell us about your stores and we will show you the team for them."

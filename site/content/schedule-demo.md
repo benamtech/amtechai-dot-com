@@ -17,11 +17,12 @@ covers:
   - "The custom agent setup: the departments your agents would run, and the results they are held to"
   - "Training for you and your people in working with your AI team"
   - "A real job, done on the call, if you bring one"
-twin_p: "The booking asks for a name, an email address and the business's name, then its industry, the topic, and a day and time on Ben's calendar (Eastern Time, shown in the visitor's own time zone). Ben is told of every booking. Book at"
+twin_p: "The booking asks for a name, an email address, a phone number and the business's name, then its industry, the topic, and a day and time on Ben's calendar (Eastern Time, shown in the visitor's own time zone). Ben is told of every booking. Book at"
 steps: ["Your details", "Industry", "Topic", "Day and time"]
 fields:
   - {k: name, label: "Your name", type: text, ph: "Jane Smith", ac: name}
   - {k: email, label: "Email address", type: email, ph: "jane@yourbusiness.com", ac: email}
+  - {k: phone, label: "Phone number", type: tel, ph: "(555) 555-0123", ac: tel}
   - {k: organization, label: "Your business's name", type: text, ph: "Smith Roofing", ac: organization}
 pick:
   industry_q: "What kind of business is it?"
@@ -48,6 +49,8 @@ words:
   name_req: "Your name, please"
   email_req: "Your email address, please"
   email_bad: "That email address does not look right"
+  phone_req: "Your phone number, please"
+  phone_bad: "That phone number does not look right"
   org_req: "Your business's name, please"
   eastern: "Eastern Time"
   note: "is when the call is on Ben's calendar"
@@ -84,6 +87,7 @@ done_rows:
   - {label: "Day", k: bookingDate}
   - {label: "Time", k: bookingTime}
   - {label: "Name", k: name}
+  - {label: "Phone", k: phone}
   - {label: "Business", k: organization}
   - {label: "Industry", k: industry}
   - {label: "Topic", k: topic}
@@ -92,5 +96,5 @@ other_h: "Or reach AMTECH another way"
 other:
   - {title: "Email", body: "ben@amtechai.com. Send the job, the question or the file.", label: "Write to Ben", to: "mailto:ben@amtechai.com"}
   - {title: "Phone", body: "(805) 886-9173.", label: "Call (805) 886-9173", to: "tel:+18058869173"}
-  - {title: "Pricing", body: "Pay as you go from $50 a month, or custom agents with guaranteed results.", label: "See pricing", to: "/pricing"}
+  - {title: "Pricing", body: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included.", label: "See pricing", to: "/pricing"}
 ---

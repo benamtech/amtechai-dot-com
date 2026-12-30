@@ -24,7 +24,7 @@ field: Your business's name
 button: Book a call
 start:
   industry: ''
-prices: Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo.
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: img/home/connect.png
 hero_alt: Plans and a hard hat on a table in a site office
 panel:
@@ -190,10 +190,10 @@ cards:
 offer_h: Name your business, then name your software.
 offer_p: On a call with Ben, your employee asks which systems you run and connects the first one while you watch.
 options:
-- h: Pay as you go
-  p: Your team on your real work, then pay as you go.
-- h: Custom agents
-  p: Set up with you, with guaranteed results, from $1,200 a month.
+- h: AI search
+  p: An audit first, then the work every month, from $1,500 a month.
+- h: Custom agent systems
+  p: Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included.
 questions_h: What owners ask next
 questions:
 - q: What if my software is not one you have heard of?

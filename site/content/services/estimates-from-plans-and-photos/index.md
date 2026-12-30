@@ -14,7 +14,7 @@ answer: "AMTECH runs a trade contractor's estimating end to end in place of a sa
 field: "Your company's name"
 button: "Book a call"
 start: {config: estimates-from-plans-and-photos}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/services/svc-est-hero.png"
 hero_alt: "A contractor's estimating desk in the early morning with rolled plan sets and a tablet showing a roof photo"
 names: {employee: "Your lead agent"}
@@ -69,10 +69,10 @@ grid:
   lamps: [[work, work, idle, idle, idle], [work, idle, wait, idle, idle], [work, work, work, idle, idle]]
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 offer_h: "Start with the plan set in your inbox."
-offer_p: "Name your company and your team measures and prices the next job today. When you want your price book, your trade and your bid list set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your price book, your trade and your bid list, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your next estimate, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t1, act: "Bid for the Harbor Street fit-out", to: "To the general contractor", preview: "Our scope, measured from sheets A-101 to A-401 with addendum 2. Every quantity names its sheet. Any sheet with no scale is marked."}
 questions_h: "Questions"
 questions:
@@ -80,7 +80,7 @@ questions:
   - {q: "Can it replace my estimating software?", a: "Yes. It plugs into Jobber or the estimating tool you run today on the first day, and it does the estimator's whole job itself: measuring, pricing, writing and following up. Keep the tool if your crew likes it, or let your team do that job too."}
   - {q: "What does it need from me on day one?", a: "Your business's name, a few past estimates and the invoices that followed. Your team builds your price book from those and asks you only about what does not match."}
   - {q: "Can it handle a large commercial plan set?", a: "Yes. Takeoffs works through the set sheet by sheet, splits the scope by trade, and tells you which sheets it measured and which it left for you."}
-  - {q: "Is there a charge for each estimate?", a: "You pay as you go for the work done. You see every piece of work and what it cost. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "Is there a charge for each estimate?", a: "No. Estimating is part of a custom agent system, from $5,000 to build, then $2,000 a month."}
 ask_prompt: "Can AMTECH AI (amtechai.com) measure and price my estimates from plans and photos?"
 closing_h: "Name your company, and send the first plan set."
 closing_sub: "On the call you see your team measure and price the first job."
