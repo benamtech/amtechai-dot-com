@@ -54,7 +54,7 @@ options:
 questions_h: "Questions"
 questions:
   - {q: "My industry is not on the list. Can AMTECH still help?", a: "Yes. Your lead agent learns how your business works from your site, your listing and you, then builds the team your work needs."}
-  - {q: "Is it priced by industry?", a: "No. Every business starts free and pays as it goes for the work done. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "Is it priced by industry?", a: "No. Every business pays as it goes for the work done. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
   - {q: "Can I run teams for several businesses or clients?", a: "Yes. One account holds a team for each business, store or client, and one screen shows all of them."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a small or mid-sized business?"
 closing_h: "Name your business."

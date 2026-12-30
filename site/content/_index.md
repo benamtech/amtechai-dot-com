@@ -24,8 +24,8 @@ app:
     - {name: "Custom agents", price: "1200", description: "Custom agents set up with you, with guaranteed results, from $1,200 a month."}
 field: "What does your business do?"
 button: "Build my team"
-under: "Free to start. Your team is working in about 90 seconds."
-book: "Or book a call"
+under: "AMTECH builds it with you, starting on a call."
+book: "Book a call"
 chips: ["A 12-tech HVAC company in Phoenix", "A candle store on Shopify", "A marketing agency with 40 clients", "Three dental offices in Ohio"]
 hero_img: "img/home/night.png"
 hero_alt: "A small American city at blue hour, every storefront and workshop lit from inside"
@@ -149,7 +149,7 @@ customers:
   - {kind: "A yard-care company", line: "The team built his website, set up online booking and replies to his customers. He runs the routes.", img: "img/landscaping/yard.png", alt: "A tidy back yard after a morning's work", href: "/customers/scoop-dogg"}
   - {kind: "An e-commerce group", line: "A team for each of eight stores keeps products, ads and email moving.", img: "img/ecommerce/stores.png", alt: "Products laid out for several online stores"}
   - {kind: "A lead-generation business", line: "The team finds store owners by name, checks every phone and email, and delivers the list.", img: "img/lead-generation/verify.png", alt: "Contact details being checked"}
-price_h: "Start free. Pay for work done."
+price_h: "Pay for work done."
 options:
   - {h: "Pay as you go", big: "$50", per: "a month to start", p: "Your team on real work today.", href: "#start", link: "Build my team"}
   - {h: "Custom", big: "$1,200", per: "a month and up", p: "Set up with you. Results agreed up front.", href: "/schedule-demo", link: "Book a call"}

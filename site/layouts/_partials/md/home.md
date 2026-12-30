@@ -7,7 +7,7 @@
 
 {{ $P.answer }}
 
-{{ $P.button }}: {{ hugo.Data.w.app }}/start
+{{ $P.button }}: {{ $o }}/schedule-demo
 
 {{ $P.under }} {{ $P.book }}: {{ $o }}/schedule-demo
 
