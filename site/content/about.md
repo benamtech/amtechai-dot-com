@@ -17,7 +17,7 @@ answer: "AMTECH AI (amtechai.com) is a technology company founded by Benjamin Pa
 field: "Your business's name"
 button: "Book a call"
 start: {industry: ""}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/company/about-hero.png"
 hero_alt: "A kitchen table at dusk with a laptop, a stack of paperwork and work gloves, and a pickup truck outside the window"
 panel:
@@ -63,8 +63,8 @@ proof: {h: "AMTECH runs on its own AI employees.", p: "AMTECH's own AI employee 
 offer_h: "Name your business and meet your team on a call."
 offer_p: "Book a call with Ben Palaskas, and see the team it would make for your work."
 options:
-  - {h: "Pay as you go", p: "Your AI employee on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 questions_h: "Questions"
 questions:
   - {q: "What does AMTECH build?", a: "A big company has an estimator, a marketing agency, a bookkeeper and an office manager. Most businesses have the owner, at the kitchen table at night. AMTECH gives every business the whole office, as AI employees that do the work. Each is an agent on a computer of its own, with a browser, a terminal, files, schedules and memory. It learns the business and keeps it written down as the business's own record: its customers, its prices, its rules and its jobs."}

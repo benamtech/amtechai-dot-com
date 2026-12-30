@@ -5,33 +5,31 @@
 # the team forming for five kinds of business (drawn in the application's look; the names and counts inside it
 # illustrate the application), four figures, the kinds of business (each a real page), the operators' band, customers,
 # price and one action. Every word the page shows is in this file.
-llms: { order: 1, label: "AMTECH", text: "AMTECH is a swarm of AI agents that runs new and existing businesses on its own, in any industry: describe a business, and a team of agents forms around it and runs its work, inside the software it already uses, with one screen where the owner directs and sees everything." }
+llms: { order: 1, label: "AMTECH", text: "AMTECH is a swarm of AI agents that runs new and existing businesses on its own, in any industry: AMTECH builds a team of agents around the business and manages it, and the team runs the work inside the software it already uses, with one screen where the owner directs and sees everything." }
 title: "AMTECH: a swarm of AI agents that runs businesses on its own"
-description: "Describe your business and AMTECH builds a team of AI agents that runs its work: sales, marketing, customers, books and operations, in your own tools."
+description: "AMTECH builds and manages a team of AI agents that runs your business's work: sales, marketing, customers, books and operations, in your own tools."
 route: "/"
 layout: "home"
 crumb: "AMTECH"
 h1a: "A swarm of AI agents"
 h1b: "that runs businesses on its own."
-sub: "New or existing, in any industry. Describe the business. The swarm sets itself up and runs it, day and night."
-answer: "AMTECH is a swarm of AI agents that runs new and existing businesses on its own, in any industry. Describe a business and a team of agents forms around it: each agent takes a part of the work, such as sales, marketing, customers, books and operations; they work together inside the business's own software, and the owner directs and sees all of it on one screen. Agencies, operators and investors run a team for every client, store or company from one account."
+sub: "In any industry. AMTECH designs it, builds it and manages it for you, day and night."
+answer: "AMTECH is a swarm of AI agents that runs new and existing businesses on its own, in any industry. AMTECH builds a team of agents around the business and manages it: each agent takes a part of the work, such as sales, marketing, customers, books and operations; they work together inside the business's own software, and the owner directs and sees all of it on one screen. Agencies, operators and investors run a team for every client, store or company from one account."
 app:
   name: "AMTECH"
   category: "AI agent teams that run a business's work"
-  features: ["A team of AI agents built from a description of the business", "Agents that work together and hand work to each other", "Each agent connected to the business's own software", "One screen to direct every agent and see its work, live", "Standing rules in plain words and a receipt for every action", "A team for each business, location, store or client, on one account"]
+  features: ["A team of AI agents built around the business", "Agents that work together and hand work to each other", "Each agent connected to the business's own software", "One screen to direct every agent and see its work, live", "Standing rules in plain words and a receipt for every action", "A team for each business, location, store or client, on one account"]
   offers:
-    - {name: "Pay as you go", price: "50", description: "Pay as you go from $50 a month in credits, for the work done."}
-    - {name: "Custom agents", price: "1200", description: "Custom agents set up with you, with guaranteed results, from $1,200 a month."}
-field: "What does your business do?"
-button: "Build my team"
-under: "AMTECH builds it with you, starting on a call."
-book: "Book a call"
-chips: ["A 12-tech HVAC company in Phoenix", "A candle store on Shopify", "A marketing agency with 40 clients", "Three dental offices in Ohio"]
+    - {name: "AI search", price: "1500", description: "AI search from $1,500 a month, starting with an audit."}
+    - {name: "Custom agent system", price: "5000", description: "A custom agent system from $5,000 to build, then $2,000 a month, with AI search included."}
+field: "Your business's name"
+button: "Book a call"
+under: "Thirty minutes with Ben Palaskas, AMTECH's founder."
+book: "See open times"
 hero_img: "img/home/night.png"
 hero_alt: "A small American city at blue hour, every storefront and workshop lit from inside"
-kinds_h: "One sentence in. A working team out."
-kinds_ready: "Team ready in"
-kinds_you: "You"
+kinds_h: "What a team does in one day."
+kinds_you: "The business"
 kinds_team: "Your team"
 kinds_today: "Today"
 kinds:
@@ -39,7 +37,6 @@ kinds:
     say: "We're a 12-tech heating and air company in Phoenix."
     firm: "Desert Air"
     url: "desert-air.amtechai.com"
-    secs: "84 seconds"
     team:
       - {who: employee, name: "Ava", job: "Runs the office"}
       - {who: t1, name: "Dispatch", job: "Schedules every tech"}
@@ -56,7 +53,6 @@ kinds:
     say: "We sell candles online, on Shopify."
     firm: "Ember and Oak"
     url: "ember-and-oak.amtechai.com"
-    secs: "86 seconds"
     team:
       - {who: employee, name: "Ada", job: "Runs the store"}
       - {who: t1, name: "Listings", job: "Every product page"}
@@ -73,7 +69,6 @@ kinds:
     say: "Marketing agency, 40 local clients."
     firm: "Brightline"
     url: "brightline.amtechai.com"
-    secs: "91 seconds"
     team:
       - {who: employee, name: "Avery", job: "Runs client work"}
       - {who: t5, name: "Reports", job: "Every client, every month"}
@@ -90,7 +85,6 @@ kinds:
     say: "Three dental offices in Ohio."
     firm: "Bright Smile Dental"
     url: "bright-smile.amtechai.com"
-    secs: "103 seconds"
     team:
       - {who: employee, name: "Ava", job: "Runs three front offices"}
       - {who: t2, name: "Nora", job: "Answers patients"}
@@ -107,7 +101,6 @@ kinds:
     say: "A six-lawyer family law firm."
     firm: "Hale and Marsh"
     url: "hale-marsh.amtechai.com"
-    secs: "90 seconds"
     team:
       - {who: employee, name: "June", job: "Runs the office"}
       - {who: t2, name: "Intake", job: "Every new enquiry"}
@@ -121,7 +114,7 @@ kinds:
     now: {who: t5, line: "Pulling filings for Thursday's hearing"}
     total: "44 jobs finished today"
 figures:
-  - {n: "90 sec", what: "from a sentence to a working team"}
+  - {n: "1 call", what: "to scope your first system"}
   - {n: "1/10", what: "the cost of the office work it takes over"}
   - {n: "24/7", what: "nights, weekends and holidays"}
   - {n: "0", what: "new software for you to learn"}
@@ -149,11 +142,11 @@ customers:
   - {kind: "A yard-care company", line: "The team built his website, set up online booking and replies to his customers. He runs the routes.", img: "img/landscaping/yard.png", alt: "A tidy back yard after a morning's work", href: "/customers/scoop-dogg"}
   - {kind: "An e-commerce group", line: "A team for each of eight stores keeps products, ads and email moving.", img: "img/ecommerce/stores.png", alt: "Products laid out for several online stores"}
   - {kind: "A lead-generation business", line: "The team finds store owners by name, checks every phone and email, and delivers the list.", img: "img/lead-generation/verify.png", alt: "Contact details being checked"}
-price_h: "Pay for work done."
+price_h: "How we work with you."
 options:
-  - {h: "Pay as you go", big: "$50", per: "a month to start", p: "Your team on real work today.", href: "#start", link: "Build my team"}
-  - {h: "Custom", big: "$1,200", per: "a month and up", p: "Set up with you. Results agreed up front.", href: "/schedule-demo", link: "Book a call"}
-  - {h: "Agencies and operators", big: "Per team", per: "one account", p: "A team for every business you run.", href: "/schedule-demo", link: "Talk to us"}
+  - {h: "AI search", big: "$1,500", per: "a month and up", p: "Starts with an audit of where you stand.", href: "/schedule-demo", link: "Book a call"}
+  - {h: "Custom agent system", big: "$5,000", per: "to build, then $2,000 a month", p: "Built around your business and managed by us. AI search included.", href: "/schedule-demo", link: "Book a call"}
+  - {h: "Several businesses", big: "By scope", per: "one account", p: "A team for every business you run.", href: "/schedule-demo", link: "Talk to us"}
 price_link: "See pricing"
 # The free door beside the paid one (lane H-SEO): the ChatGPT visibility check the audit runs, linked where a reader has
 # just seen the price. Every word is here; the layout only places it.
@@ -172,14 +165,14 @@ questions:
   - {q: "How is this different from ChatGPT?", a: "ChatGPT is a tool you drive: it tells you how. Your AMTECH agents do the work themselves, inside your own records and software, every day, and you see every job they finish."}
   - {q: "How is AMTECH different from Grok Bot or OpenAI Dots?", a: "Those give one person AI helpers to set up and run themselves. AMTECH builds the whole team for your business, connects it to your software, and runs it with you, with results agreed up front when you want them."}
   - {q: "Can I run agents for several businesses, stores or clients?", a: "Yes. One account holds a team for each business, store or client you run, and one screen shows all of them."}
-  - {q: "What does it cost?", a: "Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "What does it cost?", a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
   - {q: "Do I need to know how to use AI?", a: "No. AMTECH picks the models, sets up everything the agents need, writes their rules with you in plain words and keeps up with what changes in AI, so you never have to."}
   - {q: "Which AI models does AMTECH use?", a: "Fast open-source models, DeepSeek and GLM, chosen for each job. They are why AMTECH's agents finish work faster than other AI tools and why a team costs so little to run."}
   - {q: "What happens to my data if I leave?", a: "It is yours. Export it whenever you like, and close your account to have nothing of your business left behind."}
   - {q: "Who is AMTECH?", a: "AMTECH AI is a technology company founded by Ben Palaskas that builds swarms of AI agents which run new and existing businesses on their own, in any industry. It is not Amtech Systems."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a small business?"
 sources:
-  - "The work shown on this page (teams, jobs, counts and seconds) illustrates the AMTECH application; it is not a customer's job."
+  - "The work shown on this page (teams, jobs and counts) illustrates the AMTECH application; it is not a customer's job."
   - "Scoop Dogg: reported by Ben Palaskas, AMTECH, 27 October 2026 (scoopdogg.net)."
 reviewed: {by: "Ben Palaskas", date: "2026-11-13"}
 ---

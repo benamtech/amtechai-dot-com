@@ -1,12 +1,12 @@
 {
  "_note": "The site-wide words of the new pages (C on white), each written once. Page words live in each page's content file.",
- "prices": "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo.",
+ "prices": "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included.",
  "field": "Your business's name",
- "action": "Start your team",
+ "action": "Book a call",
  "app": "https://app.amtechai.com",
  "promise": "AMTECH is a swarm of AI agents that runs businesses on its own: it does the work of a hire, an agency or a subscription, plugs into everything you run on the first day, and gets better every week.",
  "late": "You stay in charge. No message, page, payment or booking goes out until you or a person you authorised says yes, or a standing approval in your own words covers it.",
- "closing_h": "Name your business and start your team.",
+ "closing_h": "Tell us your business. Book a call.",
  "proof": {
   "h": "Scoop Dogg was the first business run by an AI employee.",
   "p": "Pet waste and turf care in Ventura and Santa Barbara counties. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area. It started with a sales call made by AMTECH's own AI employee.",
@@ -26,7 +26,7 @@
  },
  "credits": "Type: Cormorant Garamond and Geist, SIL Open Font License. Instrument photographs: The Metropolitan Museum of Art, Open Access (CC0).",
  "sources": [
-  "The price line: AMTECH's price list, October 2026.",
+  "The price line: AMTECH's price list, December 2026.",
   "Scoop Dogg: his AI employee set up his new website, its online booking and his automatic replies; he gets bookings every week; first in ChatGPT and on Google for pet and yard cleanup across Ventura and Santa Barbara: reported by Ben Palaskas, AMTECH, 27 October 2026 (scoopdogg.net).",
   "The work shown in progress on this page (\"Step 2 of 4\" and the like) illustrates the AMTECH application; it is not a customer's job."
  ],
@@ -91,17 +91,17 @@
  },
  "connect_any": "Anything with a sign-in",
  "price2": {
-  "free_h": "Pay as you go, from $50/mo",
+  "free_h": "AI search, from $1,500/mo",
   "free": [
-   "Your team set up with you on a call",
-   "Pay as you go, only for the work done",
-   "A real job done on the call before anything else"
+   "An audit of where you stand, first",
+   "Your site, your listings and your answers worked every month",
+   "Google and the AI assistants checked every month"
   ],
-  "custom_h": "Custom agents, from $1,200/mo",
+  "custom_h": "Custom agent systems, from $5,000, then $2,000/mo",
   "custom": [
-   "Set up with you for how your business runs",
-   "Results guaranteed",
-   "Every department you hand over, run end to end"
+   "Designed and built for how your business runs",
+   "Run and managed by AMTECH",
+   "AI search included"
   ]
  },
  "ask": {
@@ -255,16 +255,16 @@
    "p": "Customers who find you through ChatGPT are ready to hire, and they usually hire whoever gets back to them first. That's why most of our clients take the next step.",
    "items": [
     {
-     "price": "From $1,200 a month",
-     "h": "An AI employee",
+     "price": "From $5,000, then $2,000 a month",
+     "h": "A custom agent system for your leads",
      "p": "It answers every call, text and web lead in seconds, day or night. It books the estimate or the showing, follows up until the customer replies, and sends you the details. Your crew stays on the job.",
      "label": "See what it does",
      "href": "/questions/can-an-ai-employee-follow-up-every-lead"
     },
     {
-     "price": "From $5,000",
-     "h": "A custom AI system",
-     "p": "A team of AI agents built around how your business runs. It can write estimates from photos and plans, chase permits and invoices, find jobs before anyone else and run the back office. Built in days, and yours to keep.",
+     "price": "From $5,000, then $2,000 a month",
+     "h": "A custom agent system for the whole office",
+     "p": "A team of AI agents built around how your business runs. It can write estimates from photos and plans, chase permits and invoices, find jobs before anyone else and run the back office. We build it, run it and keep improving it.",
      "label": "See a system built for contractors",
      "href": "/industries/contractors"
     },

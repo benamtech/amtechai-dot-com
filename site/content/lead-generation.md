@@ -9,7 +9,7 @@ route: "/lead-generation"
 layout: "landing"
 crumb: "Lead generation"
 okf_type: "Business Type"
-llms: {order: 32, label: "Lead generation", text: "Custom AI agent teams for lead generation and data agencies: businesses found across many sources, the owner or person who runs each one named with their role, contacts checked, lists delivered to any CRM, and outreach written. Engagements from $1,200/mo."}
+llms: {order: 32, label: "Lead generation", text: "Custom AI agent teams for lead generation and data agencies: businesses found across many sources, the owner or person who runs each one named with their role, contacts checked, lists delivered to any CRM, and outreach written. Custom systems from $5,000, then $2,000/mo."}
 names: {employee: "Your lead agent", t5: "Sourcing", t1: "Owner Finder", t3: "Verification", t4: "Delivery", t2: "Outreach", t6: "Builder"}
 team: [employee, t5, t1, t3, t4, t2, t6]
 h1a: "Better lists,"
@@ -19,7 +19,7 @@ answer: "AMTECH builds custom teams of AI agents for lead generation and data ag
 field: "Your company's name"
 button: "Book a call"
 book: {industry: "Lead generation and data", topic: "A lead generation agent team"}
-prices: "Custom agents with guaranteed results from $1,200 a month. Or pay as you go from $50 a month."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/lead-generation/hero.png"
 hero_alt: "A quiet office at night, two monitors glowing above a city of lights"
 panel:
@@ -76,14 +76,14 @@ offer_p: "Tell us what your clients buy. On the call we show the team we would b
 options:
   - {h: "Your own lists", p: "A team for the lists you sell."}
   - {h: "Lead generation agency", p: "A team for every client's market, on one screen."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t2, act: "First emails to 2,960 owners", to: "From your client's domain, in batches", preview: "Congratulations on the new South Lamar store."}
 questions_h: "Questions"
 questions:
   - {q: "Where do the owner names come from?", a: "Public sources: state business records, maps listings, directories and each business's own website. Every name keeps the source it came from, and a role is never guessed."}
   - {q: "How big can a list be?", a: "As big as the market. The team works in batches, and every list shows what each row cost."}
   - {q: "Can it send the data into our tools?", a: "Yes. Lists go to your client's CRM, a Google Sheet, an email tool or any system with a webhook, and stay current as businesses change."}
-  - {q: "What does it cost?", a: "Custom agents set up with you, with guaranteed results, start at $1,200 a month. You can also pay as you go for the work done, from $50 a month."}
+  - {q: "What does it cost?", a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a lead generation agency?"
 closing_h: "Your next list could be running tonight."
 closing_sub: "Tell us what your clients buy and we will show you the team for it."

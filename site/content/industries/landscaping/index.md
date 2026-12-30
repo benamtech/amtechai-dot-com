@@ -21,7 +21,7 @@ answer: "AMTECH builds custom teams of AI agents for landscaping, lawn care and 
 field: "Your company's name"
 button: "Book a call"
 start: {industry: landscaping}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/landscaping/hero.png"
 hero_alt: "A crew mowing and edging a wide lawn in front of a large home in the morning"
 panel:
@@ -75,10 +75,10 @@ grid:
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 proof: {h: "Scoop Dogg was the first business run by an AI employee.", p: "Pet waste cleanup and turf care across Ventura and Santa Barbara counties. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area."}
 offer_h: "Start with your next new customer."
-offer_p: "Book a call and see your team on your quotes and your listing. When you want your routes, contracts and billing set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your quotes, your routes, your contracts and your billing, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t1, act: "Quote for 18 Ridgeview Court", to: "To the homeowner, from your email", preview: "Weekly yard cleanup, every Tuesday, paid by card."}
 questions_h: "Questions"
 questions:
@@ -87,7 +87,7 @@ questions:
   - {q: "Does it work with Jobber or LMN?", a: "Yes. Your team works inside the software you run, so your crew leaders' mornings stay the same. It can also keep quotes, routes, visits and invoices itself when you would rather stop paying per seat."}
   - {q: "Can it measure a property without a site visit?", a: "Yes, for most bids. Quotes come from the aerial map of the address, and anything hidden under trees is marked for a walk before you price it."}
   - {q: "What does it do in winter?", a: "Winter is the busiest season: renewals go out, last year's lost bids are revisited, new homeowners in your area get a quote, and the books are ready for your accountant."}
-  - {q: "What does it cost?", a: "Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "What does it cost?", a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a landscaping or yard care company?"
 closing_h: "Name your company."
 closing_sub: "On the call you see your team start on your next quote."

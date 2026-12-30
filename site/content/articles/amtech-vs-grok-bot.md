@@ -21,7 +21,7 @@ faqs:
   - q: "Can I use Grok Bot and AMTECH together?"
     a: "Yes. Nothing stops a person from keeping a personal assistant while the business runs its own agent team."
   - q: "What does AMTECH cost?"
-    a: "Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."
+    a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."
 citations:
   - { label: "Grok Bot documentation", url: "https://docs.x.ai/grok-bot", publisher: "xAI" }
   - { label: "Bots", url: "https://docs.x.ai/grok-bot/bots", publisher: "xAI" }
@@ -58,7 +58,7 @@ It is a capable product. The difference is who it is made for and who does the s
 | **Who builds the agents** | You create each Bot, connect apps and write routines | A lead agent reads the business and builds the team; on a custom setup, AMTECH builds it with you |
 | **Whose account** | The person's account; the computer "belongs to your account" | The business's account, with a team for each business, store or client |
 | **Connections** | Apps act as the connected person's own account; Gmail connects one mailbox at a time | Each agent gets its own sign-in to the business's tools, and works through the screen where there is no other way in |
-| **Usage** | A weekly pool shared with Cursor and the Grok apps; pauses until reset when on-demand is off | Pay as you go per job, or a monthly custom engagement sized to the business |
+| **Usage** | A weekly pool shared with Cursor and the Grok apps; pauses until reset when on-demand is off | A monthly engagement sized to the business |
 | **Results** | Yours to set and check | On a custom setup, the results are agreed up front and guaranteed |
 | **Several businesses or clients** | Bots can be shared with a team; no per-business setup is documented | One screen across every business, store or client |
 

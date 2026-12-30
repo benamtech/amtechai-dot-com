@@ -98,8 +98,8 @@ ladder:
   h: "Getting named brings the lead. Speed wins the client."
   p: "A buyer who finds you through ChatGPT usually messages two or three agents. The first one to answer well usually gets the showing. That's why most agents we work with take the next step."
   items:
-    - {price: "From $1,200 a month", h: "An AI employee for your leads", p: "Answers every Zillow, website, text and call lead in seconds, day or night. Qualifies them, books the showing or the listing appointment on your calendar, and follows up until they reply.", label: "See how it follows up", href: "/questions/can-an-ai-employee-follow-up-every-lead"}
-    - {price: "From $1,200 a month", h: "A Market Deal Map", p: "Owners in your farm area most likely to sell, read every morning from deeds, permits and probate, with a letter and a valuation ready for each.", label: "See the Deal Map", href: "/real-estate"}
+    - {price: "From $5,000, then $2,000 a month", h: "An AI employee for your leads", p: "Answers every Zillow, website, text and call lead in seconds, day or night. Qualifies them, books the showing or the listing appointment on your calendar, and follows up until they reply.", label: "See how it follows up", href: "/questions/can-an-ai-employee-follow-up-every-lead"}
+    - {price: "From $5,000, then $2,000 a month", h: "A Market Deal Map", p: "Owners in your farm area most likely to sell, read every morning from deeds, permits and probate, with a letter and a valuation ready for each.", label: "See the Deal Map", href: "/real-estate"}
     - {price: "By the session", h: "ChatGPT and Claude for your team", p: "Listing descriptions, market updates, CMAs and follow-up emails in minutes, done safely. Your agents leave with prompts they'll use every day.", label: "Book a session", href: "/schedule-demo?topic=Consulting%3A%20ChatGPT%20and%20Claude%20for%20my%20team"}
 questions:
   - q: "How do I get ChatGPT to recommend me as a real estate agent?"

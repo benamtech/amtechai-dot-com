@@ -21,7 +21,7 @@ answer: "AMTECH gives a general contractor or remodeler a team of AI agents that
 field: "Your company's name"
 button: "Book a call"
 start: {industry: contractors}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/contractors/hero.png"
 hero_alt: "A three-storey commercial building under construction at golden hour, a tower crane above it"
 panel:
@@ -75,10 +75,10 @@ grid:
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 proof: {h: "The first business run by an AI employee is a local service company.", p: "Scoop Dogg runs pet waste cleanup and turf care across Ventura and Santa Barbara counties. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area."}
 offer_h: "Start with your next bid."
-offer_p: "Name your company and your team takes off the next plan set today. When you want your own draw process or bid forms set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your takeoffs, your draw process and your bid forms, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your next bid, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t4, act: "Pay application for the kitchen remodel", to: "To the owner and the lender", preview: "Line by line against the schedule of values, with every sub's lien waiver signed."}
 questions_h: "Questions"
 questions:
@@ -87,7 +87,7 @@ questions:
   - {q: "Can it do takeoffs from a full plan set?", a: "Yes. Takeoffs works through the drawings sheet by sheet, counts and measures by trade, names the scale on every sheet and lists what the drawings leave open, so your RFIs are written before the bid."}
   - {q: "Will it talk to my subs and clients?", a: "Yes, from your own email and in your words: bid invitations, package reminders, change orders and owner updates, under the rules you set."}
   - {q: "Can it keep my subs' paperwork current?", a: "Yes. Draws checks every sub's licence on the state board and every insurance certificate on file, and asks for the renewal sixty days before it lapses."}
-  - {q: "Is there a fee per project?", a: "No. Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "Is there a fee per project?", a: "No. AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a general contractor or remodeler?"
 closing_h: "Name your construction company."
 closing_sub: "Your team reads your site and your Google listing, then takes off the next plan set."

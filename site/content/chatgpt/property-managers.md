@@ -85,7 +85,7 @@ ladder:
   h: "Getting named brings owners. Answering keeps them."
   p: "Owners leave managers who don't answer, and tenants review the ones who don't fix things. The fastest way to win and keep doors is to answer everyone, fast."
   items:
-    - {price: "From $1,200 a month", h: "An AI employee for owners and tenants", p: "Answers owner inquiries and tenant messages in seconds, day or night. Books showings, takes maintenance requests with photos, sorts emergencies from the rest, and follows up with new owner leads until they sign.", label: "See how it follows up", href: "/questions/can-an-ai-employee-follow-up-every-lead"}
+    - {price: "From $5,000, then $2,000 a month", h: "An AI employee for owners and tenants", p: "Answers owner inquiries and tenant messages in seconds, day or night. Books showings, takes maintenance requests with photos, sorts emergencies from the rest, and follows up with new owner leads until they sign.", label: "See how it follows up", href: "/questions/can-an-ai-employee-follow-up-every-lead"}
     - {price: "From $5,000", h: "A custom AI system", p: "Leasing, renewals, rent reminders, vendor scheduling and owner reports run by a team of agents inside the software you already use.", label: "Talk it through", href: "/schedule-demo?topic=A%20custom%20agent%20setup"}
     - {price: "By the session", h: "ChatGPT and Claude for your team", p: "Listing descriptions, notices, owner reports and lease questions done in minutes, safely. Your team leaves with prompts they'll use every day.", label: "Book a session", href: "/schedule-demo?topic=Consulting%3A%20ChatGPT%20and%20Claude%20for%20my%20team"}
 questions:

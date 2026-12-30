@@ -14,7 +14,7 @@ answer: "AMTECH builds custom teams of AI agents for real estate firms, e-commer
 field: "Your business's name"
 button: "Book a call"
 start: {industry: ""}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/hubs/industries.png"
 hero_alt: "A small-town main street in the morning, a contractor's truck at the curb and a restaurant opening"
 panel:
@@ -46,15 +46,15 @@ industries:
 orbit_h: "Not on the list? Your team is built from your work."
 proof: {h: "Scoop Dogg was the first business run by an AI employee.", p: "Pet waste and turf care in Ventura and Santa Barbara counties. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area."}
 offer_h: "Start your AI team today."
-offer_p: "Name your business and your agents start on real work today. When you want a team set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around the work you want off your plate first, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your agents on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
   - {h: "Agencies and operators", p: "A team for every business, store or client you run, on one screen."}
 questions_h: "Questions"
 questions:
   - {q: "My industry is not on the list. Can AMTECH still help?", a: "Yes. Your lead agent learns how your business works from your site, your listing and you, then builds the team your work needs."}
-  - {q: "Is it priced by industry?", a: "No. Every business pays as it goes for the work done. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "Is it priced by industry?", a: "No. AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
   - {q: "Can I run teams for several businesses or clients?", a: "Yes. One account holds a team for each business, store or client, and one screen shows all of them."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a small or mid-sized business?"
 closing_h: "Name your business."

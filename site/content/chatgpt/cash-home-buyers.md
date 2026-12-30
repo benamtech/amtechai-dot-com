@@ -72,7 +72,7 @@ ladder:
   h: "Getting named brings sellers. Working them closes deals."
   p: "A seller who finds you through ChatGPT is calling two or three buyers that day. The one who answers, makes an offer and follows up wins the contract. And the best deals never get as far as asking ChatGPT."
   items:
-    - {price: "From $1,200 a month", h: "Seller follow-up that never sleeps", p: "Answers every seller call, text and form in seconds, asks the right questions about the house, books the walkthrough and follows up for months until they're ready.", label: "See how it follows up", href: "/questions/can-an-ai-employee-follow-up-every-lead"}
+    - {price: "From $5,000, then $2,000 a month", h: "Seller follow-up that never sleeps", p: "Answers every seller call, text and form in seconds, asks the right questions about the house, books the walkthrough and follows up for months until they're ready.", label: "See how it follows up", href: "/questions/can-an-ai-employee-follow-up-every-lead"}
     - {price: "From $5,000", h: "An off-market deal system", p: "Agents that read tax, probate, code-violation and permit records every morning, find the owners inside your buy box, estimate repairs from photos and draft an offer before anyone else calls.", label: "See the deal system", href: "/real-estate"}
     - {price: "By the session", h: "ChatGPT and Claude for your team", p: "Comps, repair estimates, seller letters and contracts reviewed in minutes. Your acquisitions team leaves with prompts they'll use every day.", label: "Book a session", href: "/schedule-demo?topic=Consulting%3A%20ChatGPT%20and%20Claude%20for%20my%20team"}
 questions:

@@ -8,7 +8,7 @@ noindex: true
 # 2026-11-16 (gala): the seed deck from amtech-biz-brain/output/2026-11-16-deck (plates v2-NN are its 26 slides, the
 # same deck JumpStart NJ and the Dealum applications have), with the new one page and two pager as documents.
 heading: "A swarm of AI agents that runs businesses on its own."
-intro: "A few questions in, a custom swarm of AI agents out in 50 to 90 seconds, running a business on its own. Proven in four industries, with $4,800 in monthly recurring revenue; our beachhead is real estate, construction and the trades. Raising a $2M seed."
+intro: "Custom swarms of AI agents, built and managed for the businesses they run. Proven in four industries, with $4,800 in monthly recurring revenue; our beachhead is real estate, construction and the trades. Raising a $2M seed."
 email: "ben@amtechai.com"
 phone: "805-886-9173"
 deck_pdf: "/investors/AMTECH-AI-seed-deck.pdf"

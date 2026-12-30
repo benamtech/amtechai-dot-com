@@ -7,7 +7,7 @@ const { chromium } = await import(path.join(here, 'node_modules/playwright/index
 const [base, out, width = '1280'] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const w = Number(width);
-const b = await chromium.launch();
+const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 const page = await b.newPage({ viewport: { width: w, height: w < 600 ? 844 : 900 } });
 await page.route(/googletagmanager|google-analytics/, (r) => r.abort());
 const calls = [];
@@ -32,6 +32,7 @@ await page.waitForTimeout(500); // the step's 0.2 s exit, then its entry
 await shot('1-errors');
 await page.getByLabel('Your name').fill('Test Person');
 await page.getByLabel('Email address').fill('test@example.com');
+await page.getByLabel('Phone number').fill('(555) 555-0123');
 await page.getByLabel("Your business's name").fill('Test Co');
 await page.locator('[data-step]:visible').getByRole('button', { name: 'Continue' }).click();
 await page.waitForTimeout(500); // the step's 0.2 s exit, then its entry

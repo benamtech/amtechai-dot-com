@@ -15,7 +15,7 @@ answer: "AMTECH's AI agent teams run whole departments of a small or mid-sized b
 field: "Your business's name"
 button: "Book a call"
 start: {industry: ""}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/hubs/services.png"
 hero_alt: "A bright back office in the morning, company vans outside the windows"
 panel:
@@ -58,12 +58,12 @@ service_groups: ["Estimates", "Public bids", "Proposals", "Getting paid", "Bookk
 offer_h: "Hand over your first department."
 offer_p: "Name your business and book a call. Ben and your lead agent show you which department to hand over first."
 options:
-  - {h: "Pay as you go", p: "Your first department on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 questions_h: "Questions"
 questions:
   - {q: "What exactly is a service?", a: "A whole department of your business, run end to end by the AI agents built for that work."}
-  - {q: "Do I pay per service?", a: "No. Your team runs the departments you hand it; you pay as you go for the work done, from $50 a month."}
+  - {q: "Do I pay per service?", a: "No. One custom system covers the departments you hand over, from $5,000 to build, then $2,000 a month."}
   - {q: "Can a service replace the software I pay for?", a: "Yes. Your agents plug into what you run on the first day and can take over that software's job, with a custom setup where you need one."}
   - {q: "What if my work is not on the list?", a: "Describe it. Your lead agent builds the team for the work your business actually has."}
 ask_prompt: "Which AI services does AMTECH AI (amtechai.com) offer for small businesses?"

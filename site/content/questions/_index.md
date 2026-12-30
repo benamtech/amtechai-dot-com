@@ -14,7 +14,7 @@ answer: "AMTECH answers the questions owners ask before they hand work to AI age
 field: "Your business's name"
 button: "Book a call"
 start: {industry: ""}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/hubs/questions.png"
 hero_alt: "A business owner at a cafe window in the morning, a coffee and a phone on the table"
 panel:
@@ -41,14 +41,14 @@ cards:
   - {who: [t4], h: "AMTECH vs. OpenAI Dots", p: "One always-on agent per person, or a team for the whole business.", href: "/articles/amtech-vs-openai-dots"}
   - {who: [t6], h: "AMTECH vs. ChatGPT or Claude", p: "When a chat tool is enough, and when a business needs agents of its own.", href: "/articles/amtech-vs-chatgpt-claude"}
 offer_h: "Ask your own team."
-offer_p: "Name your business, and your agents answer the question you came with by doing the first piece of the work."
+offer_p: "Book a call and bring the question you came with. We answer it for your business."
 options:
-  - {h: "Pay as you go", p: "Your agents on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 questions_h: "Questions"
 questions:
   - {q: "What does AMTECH do?", a: "AMTECH builds a custom team of AI agents for your business. Each agent takes a part of the work, they work together inside the software you already use, and you run all of them from one screen."}
-  - {q: "What does it cost?", a: "Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "What does it cost?", a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a small business, and how is it different from ChatGPT?"
 closing_h: "Ask your own team."
 closing_sub: "Name your business and book a call. Your agents answer by doing the first piece of the work on it."

@@ -19,7 +19,7 @@ answer: "AMTECH builds a team of AI agents for painting contractors that does th
 field: "Your painting company's name"
 button: "Book a call"
 start: {industry: painting}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/painting/paint-hero.png"
 hero_alt: "A painter on a ladder painting the white trim of a colonial house in morning light"
 panel:
@@ -73,10 +73,10 @@ grid:
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 proof: {h: "The first business run by an AI employee is a local service company, like yours.", p: "Scoop Dogg runs pet waste cleanup and turf care across Ventura and Santa Barbara counties, and like a painting company he wins his work from homeowners who ask for a price. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area."}
 offer_h: "Start with your next walkthrough."
-offer_p: "Name your painting company and your team writes the next proposal from your own photos. When you want commercial repaints or your own spec sheets set up with you, with the results agreed up front, we build it together."
+offer_p: "Book a call. We scope the system with you around your proposals, your commercial repaints and your spec sheets, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your next proposal, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t1, act: "Proposal for the colonial on Elm Street", to: "To the homeowner on Elm Street", preview: "It was good to walk the house with you today. Your proposal is attached with three options, each with the prep, the coats and the paint line we would use."}
 questions_h: "Questions"
 questions:
@@ -85,7 +85,7 @@ questions:
   - {q: "Does it replace PaintScout or DripJobs?", a: "It can. Your team starts inside the proposal software you use today, and it can also write, send and track every proposal, signature and deposit itself, in your format and at your rates."}
   - {q: "Will it handle colour questions?", a: "Yes, the routine ones. It answers from your colour process and the selections already on the job, and passes anything that needs your eye straight to you."}
   - {q: "What about older houses?", a: "Every house built before 1978 is flagged on the proposal, with lead-safe prep, containment and cleanup priced as their own lines and the paperwork kept with the job."}
-  - {q: "What does it cost?", a: "Pay as you go for the work done, from $50 a month. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "What does it cost?", a: "AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a painting contractor?"
 closing_h: "Name your painting company."
 closing_sub: "Your team reads your site and your Google listing, then writes the first proposal from your own photos."

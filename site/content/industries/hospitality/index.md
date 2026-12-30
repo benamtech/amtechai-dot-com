@@ -19,7 +19,7 @@ answer: "AMTECH gives a restaurant or hospitality group a team of AI agents that
 field: "Your restaurant group's name"
 button: "Book a call"
 start: {industry: hospitality}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/hospitality/hosp-hero.png"
 hero_alt: "A restaurant dining room before opening, tables set in warm morning light"
 panel:
@@ -73,10 +73,10 @@ grid:
   legend: {work: "working", wait: "waiting on you", idle: "idle"}
 proof: {h: "Scoop Dogg was the first business run by an AI employee.", p: "Scoop Dogg runs pet waste cleanup and turf care across Ventura and Santa Barbara counties. Like a restaurant's inbox, his fills with questions while he is busy with the work. His AI employee set up his new website and its online booking, then set up his automatic replies itself. He gets bookings every week, and he is first in ChatGPT and on Google for pet and yard cleanup in his area."}
 offer_h: "Start with tomorrow's recap."
-offer_p: "Name your restaurant group and your team writes the first morning recap from your own numbers. When you run a way of your own, such as a central kitchen or your own costing, we set it up with you, with the results agreed up front."
+offer_p: "Book a call. We scope the system with you around your morning numbers, your costing and every location, agree the results up front, then build it and manage it."
 options:
-  - {h: "Pay as you go", p: "Your team on your numbers, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 approval: {who: t2, act: "Event contract for Saturday's rehearsal dinner", to: "To the host", preview: "The contract with the private room, the set menu and wine pairing you chose, and a link to pay the deposit that holds the date."}
 questions_h: "Questions"
 questions:
@@ -85,7 +85,7 @@ questions:
   - {q: "Who replies to guests and reviews?", a: "Your team does, in your house voice and under the rules you set, such as thanking five-star reviews or confirming a reservation that is already booked."}
   - {q: "Can it do our hiring?", a: "Yes. It writes and posts the job for the line cook or server you need, reads every application as it arrives, and books the interviews your managers choose on their own calendars."}
   - {q: "Does it get us ready for health inspections?", a: "Yes. It reads each location's past inspection reports from the county and builds a walk-through checklist from what the inspector wrote last time, so your managers fix it first."}
-  - {q: "Is it priced per location?", a: "No. Pay as you go for the work done, from $50 a month across every location. Custom agents set up with you, with guaranteed results, start at $1,200 a month."}
+  - {q: "Is it priced per location?", a: "No. AI search starts at $1,500 a month and begins with an audit. A custom agent system starts at $5,000 to build, then $2,000 a month to run and manage, with AI search included."}
 ask_prompt: "What does AMTECH AI (amtechai.com) do for a restaurant group?"
 closing_h: "Name your restaurant group."
 closing_sub: "Your team reads your site and your Google listings, then writes the first morning recap from your own numbers."

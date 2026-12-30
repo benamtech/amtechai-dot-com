@@ -16,7 +16,7 @@ answer: "To reach AMTECH AI, book a call with its founder Ben Palaskas at amtech
 field: "Your business's name"
 button: "Book a call"
 book: {industry: "Something else", topic: "A custom agent setup"}
-prices: "Custom agents with guaranteed results from $1,200/mo. Or pay as you go from $50/mo."
+prices: "AI search from $1,500/mo. Custom agent systems from $5,000, then $2,000/mo, with AI search included."
 hero_img: "img/hubs/questions.png"
 hero_alt: "A business owner at a cafe window in the morning, a coffee and a phone on the table"
 panel:
@@ -45,10 +45,10 @@ cards:
   - {who: [t3], h: "Phone", p: "(805) 886-9173.", href: "tel:+18058869173"}
   - {who: [t6], h: "Already have a team", p: "Sign in at app.amtechai.com. Your team opens with all its work.", href: "https://app.amtechai.com/signup"}
 offer_h: "Have your team built with you."
-offer_p: "Book a call and Ben sets up your team with you, with the results agreed up front. To start on your own today, press Start at the top of any page."
+offer_p: "Book a call with Ben. He scopes the system with you, with the results agreed up front, and AMTECH builds and manages it."
 options:
-  - {h: "Pay as you go", p: "Your agents on your real work, then pay as you go."}
-  - {h: "Custom agents", p: "Set up with you, with guaranteed results, from $1,200 a month."}
+  - {h: "AI search", p: "An audit first, then the work every month, from $1,500 a month."}
+  - {h: "Custom agent systems", p: "Designed, built and managed for you, from $5,000, then $2,000 a month. AI search included."}
 questions_h: "Questions"
 questions:
   - {q: "Who will I talk to?", a: "Ben Palaskas, who founded AMTECH AI and sets up custom teams himself."}
